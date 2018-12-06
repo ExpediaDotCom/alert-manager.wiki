@@ -13,7 +13,7 @@ We're creating AM with several goals in mind:
 
 ## Design
 
-Alert Manager receives all the alerts in a **kafka** topic, and all dependent capabilities like notification, storage etc are implemented in separate applications which are hooked up to kafka. This helps us to add more features to Alert Manager in a scalable fashion for AM. Kafka will act as the nervous system.
+Alert Manager receives all the alerts in a **kafka** topic, and all dependent capabilities like notification, storage etc are implemented as separate applications which are hooked up to kafka. This helps us to add more features to Alert Manager in a scalable fashion for AM. Kafka will act as the nervous system.
 Subscription rules are stored in elastic search.
 
 [[images/alert-manager-design.png]]

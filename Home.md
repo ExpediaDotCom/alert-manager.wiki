@@ -8,7 +8,7 @@ We're creating AM with several goals in mind:
 
 - It should be able configure **alert subscription** rules in an easy manner.
 - It should provide integration points to commonly used **notification channels**.
-- Alerts received should be persisted in a store and if needed, we should be able to add custom store implementations in a pluggable fashion.
+- Alerts received should be **persisted and queryable**. If needed, we should be able to add custom store implementations in a pluggable fashion.
 - It should provision the capability to **group and silence/prohibit** alerts. This feature should be extendable whenever needed.
 
 ## Design
